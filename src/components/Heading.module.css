@@ -1,4 +1,6 @@
-.heading{
-    background: brown;
-    color: red;
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.4rem; /*24 px*/
 }
